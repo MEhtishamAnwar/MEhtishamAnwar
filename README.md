@@ -25,6 +25,7 @@ I’m currently focusing on building applications that combine
 
 I’m developing toward **Forward Deployed Engineering**, focusing on bridging technology and real-world business problems.
 
+
 ### My approach:
 
 **Understand → Design → Build → Integrate → Deploy → Improve**
