@@ -41,7 +41,6 @@ I’m interested in engineering solutions that:
 
 ## 📌 Featured Projects
 
-
 ### 🤖 SocioSync
 
 An AI-powered social media automation platform designed to help users create, schedule, manage, and analyze social media content.
