@@ -3,7 +3,6 @@
 ### Software Engineer | Full-Stack MERN Developer | AI & SaaS | Forward Deployed Engineering
 
 ## 🚀 What I Do
-
 * 💻 Full-Stack Web Development
 * ⚛️ React.js & Modern Frontend Development
 * 🟢 Node.js & Express.js Backend Development
