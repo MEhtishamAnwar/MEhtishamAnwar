@@ -7,7 +7,6 @@ I'm a Software Engineering graduate passionate about building modern web applica
 My interests combine software development, data analytics, AI integration, and IT infrastructure to deliver practical and scalable solutions.
 
 ---
-
 ## 🚀 What I Do
 
 - 💻 Full-Stack Web Development (MERN Stack)
