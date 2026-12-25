@@ -1,6 +1,6 @@
 # 👋 Hi, I'm M Ehtisham Anwar
 
-### Software Engineer | Full-Stack MERN Developer | Data Analyst | IT Support Engineer
+### Software Engineer | Full-Stack MERN Developer | Data Analyst | IT Support Engineer | Forward Deployed Engineer  
 
 I'm a Software Engineering graduate passionate about building modern web applications, AI-powered solutions, SaaS products, and solving real-world business problems through technology.
 
